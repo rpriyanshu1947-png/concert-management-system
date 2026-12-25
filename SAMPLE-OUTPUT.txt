@@ -1,0 +1,179 @@
+==========================================
+       CONCERT MANAGEMENT SYSTEM
+==========================================
+
+1. View all concerts
+2. Add a concert
+3. Book tickets
+4. View all bookings
+5. Cancel a booking
+6. View sales summary
+7. Exit
+Enter your choice: Enter a whole number from 1 to 7.
+Enter your choice: 
+--- AVAILABLE CONCERTS AND TICKET PRICES ---
+ID: 1 | Sunset Sessions
+Artist: The Amber Lights | Venue: City Auditorium
+Date: 2027-01-07
+Seats available: 200/200
+Regular: Rs. 800 | VIP: Rs. 1,600
+------------------------------------------
+ID: 2 | Electric Evening
+Artist: Neon Horizon | Venue: Open Air Arena
+Date: 2027-01-23
+Seats available: 500/500
+Regular: Rs. 1,200 | VIP: Rs. 2,400
+------------------------------------------
+ID: 3 | Acoustic Night
+Artist: River Strings | Venue: Harmony Hall
+Date: 2027-02-07
+Seats available: 100/100
+Regular: Rs. 500 | VIP: Rs. 1,000
+------------------------------------------
+Enter concert ID: Customer name: 1. Regular ticket (Rs. 800)
+2. VIP ticket (Rs. 1,600)
+Choose ticket type: Number of tickets: Total price: Rs. 3,200
+Confirm booking? (y/n): 
+Booking successful!
+Booking ID: 1001
+Customer: Alex | Concert: Sunset Sessions
+Ticket type: VIP | Quantity: 2 | Total: Rs. 3,200
+Status: CONFIRMED
+
+1. View all concerts
+2. Add a concert
+3. Book tickets
+4. View all bookings
+5. Cancel a booking
+6. View sales summary
+7. Exit
+Enter your choice: 
+--- SALES SUMMARY ---
+Total concerts       : 3
+Confirmed bookings   : 1
+Cancelled bookings   : 0
+Tickets booked       : 2
+Active booking value : Rs. 3,200
+
+Per concert:
+Sunset Sessions          2/200 tickets booked | Rs. 3,200
+Electric Evening         0/500 tickets booked | Rs. 0
+Acoustic Night           0/100 tickets booked | Rs. 0
+
+1. View all concerts
+2. Add a concert
+3. Book tickets
+4. View all bookings
+5. Cancel a booking
+6. View sales summary
+7. Exit
+Enter your choice: 
+--- ALL BOOKINGS ---
+Booking ID: 1001
+Customer: Alex | Concert: Sunset Sessions
+Ticket type: VIP | Quantity: 2 | Total: Rs. 3,200
+Status: CONFIRMED
+------------------------------------------
+Enter booking ID to cancel: Confirm cancellation of booking 1001? (y/n): Booking cancelled. 2 ticket(s) returned to availability.
+
+1. View all concerts
+2. Add a concert
+3. Book tickets
+4. View all bookings
+5. Cancel a booking
+6. View sales summary
+7. Exit
+Enter your choice: 
+--- AVAILABLE CONCERTS AND TICKET PRICES ---
+ID: 1 | Sunset Sessions
+Artist: The Amber Lights | Venue: City Auditorium
+Date: 2027-01-07
+Seats available: 200/200
+Regular: Rs. 800 | VIP: Rs. 1,600
+------------------------------------------
+ID: 2 | Electric Evening
+Artist: Neon Horizon | Venue: Open Air Arena
+Date: 2027-01-23
+Seats available: 500/500
+Regular: Rs. 1,200 | VIP: Rs. 2,400
+------------------------------------------
+ID: 3 | Acoustic Night
+Artist: River Strings | Venue: Harmony Hall
+Date: 2027-02-07
+Seats available: 100/100
+Regular: Rs. 500 | VIP: Rs. 1,000
+------------------------------------------
+
+1. View all concerts
+2. Add a concert
+3. Book tickets
+4. View all bookings
+5. Cancel a booking
+6. View sales summary
+7. Exit
+Enter your choice: 
+--- SALES SUMMARY ---
+Total concerts       : 3
+Confirmed bookings   : 0
+Cancelled bookings   : 1
+Tickets booked       : 0
+Active booking value : Rs. 0
+
+Per concert:
+Sunset Sessions          0/200 tickets booked | Rs. 0
+Electric Evening         0/500 tickets booked | Rs. 0
+Acoustic Night           0/100 tickets booked | Rs. 0
+
+1. View all concerts
+2. Add a concert
+3. Book tickets
+4. View all bookings
+5. Cancel a booking
+6. View sales summary
+7. Exit
+Enter your choice: 
+--- ADD CONCERT ---
+Concert name: Artist / band: Venue: Date (YYYY-MM-DD): Total ticket capacity: Regular ticket price (whole rupees): Concert created successfully! ID: 4
+
+1. View all concerts
+2. Add a concert
+3. Book tickets
+4. View all bookings
+5. Cancel a booking
+6. View sales summary
+7. Exit
+Enter your choice: 
+--- AVAILABLE CONCERTS AND TICKET PRICES ---
+ID: 1 | Sunset Sessions
+Artist: The Amber Lights | Venue: City Auditorium
+Date: 2027-01-07
+Seats available: 200/200
+Regular: Rs. 800 | VIP: Rs. 1,600
+------------------------------------------
+ID: 2 | Electric Evening
+Artist: Neon Horizon | Venue: Open Air Arena
+Date: 2027-01-23
+Seats available: 500/500
+Regular: Rs. 1,200 | VIP: Rs. 2,400
+------------------------------------------
+ID: 3 | Acoustic Night
+Artist: River Strings | Venue: Harmony Hall
+Date: 2027-02-07
+Seats available: 100/100
+Regular: Rs. 500 | VIP: Rs. 1,000
+------------------------------------------
+ID: 4 | New Concert
+Artist: Test Artist | Venue: Test Venue
+Date: 2026-12-31
+Seats available: 50/50
+Regular: Rs. 700 | VIP: Rs. 1,400
+------------------------------------------
+
+1. View all concerts
+2. Add a concert
+3. Book tickets
+4. View all bookings
+5. Cancel a booking
+6. View sales summary
+7. Exit
+Enter your choice: Thank you for using the Concert Management System.
